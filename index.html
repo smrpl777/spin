@@ -62,7 +62,9 @@ h1{font:500 clamp(46px,12vw,84px)/1 Fraunces,Georgia,serif;letter-spacing:-.01em
 .go.back svg{transform:rotate(180deg)}
 .go.back{position:sticky;bottom:calc(16px + env(safe-area-inset-bottom,0px));right:auto;align-self:flex-end;margin:20px calc(-1*clamp(8px,2vw,22px)) 0 0;flex:none;z-index:2;box-shadow:0 4px 14px rgba(40,25,10,.25)}
 @media(max-width:480px){.corner .bubble{white-space:normal;max-width:140px}}
-.go{position:absolute;right:clamp(14px,3vw,22px);bottom:clamp(14px,3vw,22px);width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,40,20,.12);display:grid;place-items:center;color:var(--blue);transition:transform .2s,box-shadow .2s}
+.go{position:absolute;right:clamp(14px,3vw,22px);bottom:clamp(14px,3vw,22px);height:44px;padding:0 14px 0 18px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,40,20,.12);display:inline-flex;align-items:center;gap:8px;color:var(--blue);font:700 15px "DM Sans",sans-serif;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.go.back{padding:0 18px 0 14px}
+.go.back:hover{transform:translateX(-2px)}
 .go:hover{transform:translateX(2px);box-shadow:0 4px 12px rgba(60,40,20,.18)}
 .go:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .go svg{width:20px;height:20px}
@@ -110,12 +112,12 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 "DM Sans",sans-ser
       <div class="rule"></div>
       <p class="sub">UC Berkeley · Cognitive Science</p>
       <p class="contact"><a href="mailto:smrpl777@gmail.com" data-copy="smrpl777@gmail.com" title="Click to copy">smrpl777@gmail.com</a><a href="tel:+16503365612" data-copy="(650) 336-5612" title="Click to copy">(650) 336-5612</a></p><span class="sr" id="copied" aria-live="polite"></span>
-      <button class="go" id="toBack" type="button" aria-label="See highlighted works"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="go" id="toBack" type="button">See work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </section>
     <section class="face rear" id="rear" aria-hidden="true" inert>
       <h2>Highlighted works</h2>
       <ul class="sites" id="sites"></ul>
-      <button class="go back" id="toFront" type="button" aria-label="Back to card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="go back" id="toFront" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Contact details</button>
     </section>
    </div>
   </div>
