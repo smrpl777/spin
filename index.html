@@ -64,6 +64,7 @@ h1{font:500 clamp(46px,12vw,84px)/1 Fraunces,Georgia,serif;letter-spacing:-.01em
 @media(max-width:480px){.corner .bubble{white-space:normal;max-width:140px}}
 .go{position:absolute;right:clamp(14px,3vw,22px);bottom:clamp(14px,3vw,22px);height:44px;padding:0 14px 0 18px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,40,20,.12);display:inline-flex;align-items:center;gap:8px;color:var(--blue);font:700 15px "DM Sans",sans-serif;white-space:nowrap;transition:transform .2s,box-shadow .2s}
 .go.back{padding:0 18px 0 14px}
+.avatar{position:absolute;top:clamp(18px,4vw,32px);right:clamp(18px,4vw,32px);width:clamp(68px,13vw,96px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 16px -6px rgba(60,40,20,.4)}
 .go.back:hover{transform:translateX(-2px)}
 .go:hover{transform:translateX(2px);box-shadow:0 4px 12px rgba(60,40,20,.18)}
 .go:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
@@ -107,6 +108,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 "DM Sans",sans-ser
   <div class="card" id="card">
    <div class="flip">
     <section class="face" id="front">
+      <img class="avatar" src="headshot.jpg" width="240" height="240" alt="Smera Patil">
       <h1>Smera Patil</h1>
       <p class="role">Web Designer</p>
       <div class="rule"></div>
