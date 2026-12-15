@@ -64,7 +64,15 @@ h1{font:500 clamp(46px,12vw,84px)/1 Fraunces,Georgia,serif;letter-spacing:-.01em
 @media(max-width:480px){.corner .bubble{white-space:normal;max-width:140px}}
 .go{position:absolute;right:clamp(14px,3vw,22px);bottom:clamp(14px,3vw,22px);height:44px;padding:0 14px 0 18px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,40,20,.12);display:inline-flex;align-items:center;gap:8px;color:var(--blue);font:700 15px "DM Sans",sans-serif;white-space:nowrap;transition:transform .2s,box-shadow .2s}
 .go.back{padding:0 18px 0 14px}
-.avatar{position:absolute;top:clamp(18px,4vw,32px);right:clamp(18px,4vw,32px);width:clamp(68px,13vw,96px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 16px -6px rgba(60,40,20,.4)}
+#front{padding-right:calc(36% + clamp(22px,4vw,40px))}
+#front h1{font-size:clamp(40px,6vw,64px)}
+.photo{position:absolute;top:0;right:0;bottom:0;width:36%;max-width:none;height:100%;object-fit:cover;object-position:50% 35%;border-radius:0 5px 5px 0}
+#front,.rear{transition:visibility 0s linear .35s}
+.card.back #front,.card:not(.back) .rear{visibility:hidden}
+@media(prefers-reduced-motion:reduce){#front,.rear{transition:none}}
+@media(max-width:480px){body .corner{position:static;justify-content:center;align-items:center;gap:14px;margin:0 auto;padding:4px 16px calc(32px + env(safe-area-inset-bottom,0px))}.corner .bubble{margin-bottom:0;border-radius:12px 12px 12px 2px}main{min-height:0;padding-bottom:28px}}
+@media(max-width:480px){#front .go{position:static;align-self:stretch;justify-content:center;margin-top:22px;padding:0 18px}#front{min-height:0;padding-bottom:22px}#front .contact{margin-right:0}
+#front{padding-right:clamp(22px,6vw,56px);padding-top:0;justify-content:flex-start}#front h1{font-size:clamp(44px,12vw,56px)}.photo{position:static;order:-1;width:calc(100% + 2*clamp(22px,6vw,56px));height:auto;aspect-ratio:4/3.4;margin:0 calc(-1*clamp(22px,6vw,56px)) 24px;border-radius:5px 5px 0 0;object-position:50% 30%}}
 .go.back:hover{transform:translateX(-2px)}
 .go:hover{transform:translateX(2px);box-shadow:0 4px 12px rgba(60,40,20,.18)}
 .go:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
@@ -108,7 +116,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 "DM Sans",sans-ser
   <div class="card" id="card">
    <div class="flip">
     <section class="face" id="front">
-      <img class="avatar" src="headshot.jpg" width="240" height="240" alt="Smera Patil">
+      <img class="photo" src="portrait.jpg" width="750" height="1000" alt="Smera Patil">
       <h1>Smera Patil</h1>
       <p class="role">Web Designer</p>
       <div class="rule"></div>
@@ -227,7 +235,7 @@ wb.onclick=()=>{
 };
 
 const tagFg=c=>["#f6c628","#7fd1ae","#f7f2e8"].includes(c)?"#1f1b16":"#fff";
-function head(label){if(won.jackpot&&label==="You won")label="★ Jackpot!";return `<span class="tag" style="background:${won.c};color:${tagFg(won.c)};${won.c==="#f7f2e8"?"border:1px solid #1f1b16":""}">${label}</span><h2 class="pz" id="pz">${esc(won.t)}</h2>`}
+function head(label){if(won.jackpot&&label==="You won")label="★ Jackpot!";return `<span class="tag" style="background:#2f7a33;color:#fff">${label}</span><h2 class="pz" id="pz">${esc(won.t)}</h2>`}
 
 function claim(){
   body.innerHTML=head("You won")+`<p>${esc(won.d)}</p><p class="note">It's free. Tell me where to send it.</p>
