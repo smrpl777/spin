@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Smera Patil card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--oat:light-dark(#e8dfcf,#24201b);--card:light-dark(#f7f2e8,#2f2a23);--ink:light-dark(#1f1b16,#f1eadc);--muted:light-dark(#6b6155,#b8ad9c);--line:light-dark(#d6cbb7,#463e33);
+--blue:#2f6fae;--yel:#f6c628;--grn:#2f7a33;--mint:#7fd1ae;--red:#d1352a;--dark:#1f1b16}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--oat);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+main{min-height:100%;display:grid;place-items:center;padding-block:48px 140px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.card{position:relative;width:min(100%,640px);perspective:1600px}
+.flip{display:grid;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+#front{aspect-ratio:3.5/2}
+.card:not(.back) .rear,.card.back #front{position:absolute;inset:0;overflow:hidden}
+.card.back .flip{transform:rotateY(180deg)}
+.face{grid-area:1/1;position:relative;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 50px -24px rgba(60,40,20,.35);display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,6vw,56px)}
+.rear{transform:rotateY(180deg);justify-content:flex-start;padding:clamp(22px,4vw,36px) clamp(22px,5vw,44px) clamp(14px,3vw,22px)}
+.rear h2{font:500 clamp(26px,5vw,38px)/1.1 Fraunces,Georgia,serif;margin:0 0 4px}
+.sites{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sites li{display:flex;flex-direction:column;gap:10px}
+.sites .tx p{font-size:14px;line-height:1.5;margin:6px 0 0}
+.sites .vis{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--blue);text-decoration:none;padding-block:6px}
+.sites .vis:hover{text-decoration:underline}
+.work{position:fixed;z-index:31;inset:0;margin:auto;width:min(620px,calc(100% - 32px));height:fit-content;max-height:calc(100% - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,4vw,36px);box-shadow:0 30px 60px -20px rgba(40,25,10,.45)}
+.work .x{background:var(--card);z-index:1;top:12px;right:12px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.work .th{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-bottom:18px}
+.work .th svg{display:block;width:100%;height:100%}
+.work .kick{font-size:13px;font-weight:700;color:var(--muted)}
+.work h2{font:500 clamp(28px,5vw,36px)/1.1 Fraunces,Georgia,serif;margin:4px 0 16px}
+.work h3{font:600 15px "DM Sans",sans-serif;margin:18px 0 4px}
+.work p{margin:0}
+.work .law{background:var(--oat);border-left:3px solid var(--blue);border-radius:0 8px 8px 0;padding:14px 16px;margin-top:20px}
+.work .law h3{margin-top:0;color:var(--blue)}
+.work .row{margin-top:20px}
+.sites .th{display:block;aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.sites .th svg{display:block;width:100%;height:100%}
+.sites a.th:hover{transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(60,40,20,.35)}
+.sites b{font:500 19px/1.2 Fraunces,Georgia,serif;display:block}
+.sites .nt{display:block;font-size:13px;line-height:1.4;color:var(--muted);margin-top:2px}
+@media(max-width:560px){.sites{grid-template-columns:minmax(0,1fr);gap:0}.sites li{gap:12px;padding:18px 0;border-top:1px solid var(--line)}.sites li:last-child{padding-bottom:0}.sites b{font-size:22px}.sites .tx p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.flip{transition:none}}
+h1{font:500 clamp(46px,12vw,84px)/1 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0}
+.role{font:italic 400 clamp(22px,4.4vw,34px)/1.2 Fraunces,Georgia,serif;margin:.35em 0 0}
+.rule{width:48px;height:2px;background:var(--ink);opacity:.5;margin:clamp(14px,3vw,24px) 0}
+.sub{font-size:clamp(14px,2.4vw,17px);color:var(--muted);margin:0}
+@media(max-width:480px){#front{aspect-ratio:auto;min-height:62vh}}
+.go{cursor:pointer;padding:0}
+.contact{display:flex;flex-wrap:wrap;gap:4px 18px;margin:clamp(14px,3vw,22px) 60px 0 0;font-size:clamp(14px,2.2vw,16px)}
+.contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-block:4px}
+.contact a:hover{border-color:var(--ink)}
+.contact a.ok{color:var(--grn);border-color:var(--grn)}
+:root[data-theme=dark] .contact a.ok{color:var(--mint);border-color:var(--mint)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .contact a.ok{color:var(--mint);border-color:var(--mint)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.go.back svg{transform:rotate(180deg)}
+.go.back{position:sticky;bottom:calc(16px + env(safe-area-inset-bottom,0px));right:auto;align-self:flex-end;margin:20px calc(-1*clamp(8px,2vw,22px)) 0 0;flex:none;z-index:2;box-shadow:0 4px 14px rgba(40,25,10,.25)}
+@media(max-width:480px){.corner .bubble{white-space:normal;max-width:140px}}
+.go{position:absolute;right:clamp(14px,3vw,22px);bottom:clamp(14px,3vw,22px);width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px rgba(60,40,20,.12);display:grid;place-items:center;color:var(--blue);transition:transform .2s,box-shadow .2s}
+.go:hover{transform:translateX(2px);box-shadow:0 4px 12px rgba(60,40,20,.18)}
+.go:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.go svg{width:20px;height:20px}
+
+/* corner wheel */
+.corner{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:10;display:flex;align-items:flex-end;gap:10px}
+.wb{position:relative;width:clamp(96px,22vw,132px);aspect-ratio:1;border:0;padding:0;background:none;cursor:pointer;border-radius:50%}
+.wb:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+#wheel{width:100%;height:100%;display:block;transition:transform 3.8s cubic-bezier(.12,.8,.12,1);filter:drop-shadow(0 8px 14px rgba(40,25,10,.3))}
+.ptr{position:absolute;top:-8px;left:50%;width:22px;height:28px;transform:translateX(-50%)}
+.bubble{background:var(--dark);color:#fff;font:700 14px/1.2 "DM Sans",sans-serif;padding:8px 12px;border-radius:12px 12px 12px 2px;margin-bottom:18px;white-space:nowrap;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.wb:not(:disabled):hover #wheel{transform:rotate(20deg);transition-duration:.4s}
+
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(20,15,10,.35);z-index:20}
+.sheet{position:fixed;z-index:21;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(400px,calc(100% - 32px));max-height:calc(100% - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px 20px 20px;box-shadow:0 30px 60px -20px rgba(40,25,10,.45)}
+.x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:24px;cursor:pointer;border-radius:50%}
+.tag{display:inline-block;font:700 13px "DM Sans",sans-serif;padding:3px 10px;border-radius:999px;color:#fff}
+.pz{font:500 30px/1.1 Fraunces,Georgia,serif;margin:10px 0 6px}
+.sheet p{margin:0 0 10px}
+label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input{width:100%;min-height:46px;font:16px "DM Sans",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--oat);color:var(--ink)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);margin-top:12px}
+.consent input{width:20px;height:20px;min-height:20px;flex:none;margin-top:2px}
+.consent label{margin:0;font-weight:400;font-size:14px}
+.err{color:var(--red);font-size:14px;font-weight:700;margin-top:8px}
+.btn{min-height:46px;padding:10px 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--card);font:700 16px "DM Sans",sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.alt{background:transparent;color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.note{font-size:14px;color:var(--muted)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 "DM Sans",sans-serif;background:var(--oat);border-radius:10px;padding:12px;margin:10px 0 0;max-height:200px;overflow:auto}
+@media(prefers-reduced-motion:reduce){#wheel{transition-duration:.01s}.bubble{animation:none}}
+</style>
+</head>
+<body>
+
+<main>
+  <div class="card" id="card">
+   <div class="flip">
+    <section class="face" id="front">
+      <h1>Smera Patil</h1>
+      <p class="role">Web Designer</p>
+      <div class="rule"></div>
+      <p class="sub">UC Berkeley · Cognitive Science</p>
+      <p class="contact"><a href="mailto:smrpl777@gmail.com" data-copy="smrpl777@gmail.com" title="Click to copy">smrpl777@gmail.com</a><a href="tel:+16503365612" data-copy="(650) 336-5612" title="Click to copy">(650) 336-5612</a></p><span class="sr" id="copied" aria-live="polite"></span>
+      <button class="go" id="toBack" type="button" aria-label="See highlighted works"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </section>
+    <section class="face rear" id="rear" aria-hidden="true" inert>
+      <h2>Highlighted works</h2>
+      <ul class="sites" id="sites"></ul>
+      <button class="go back" id="toFront" type="button" aria-label="Back to card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </section>
+   </div>
+  </div>
+</main>
+
+<div class="corner">
+  <button class="wb" id="wb" type="button" aria-label="Spin the wheel for a free website service">
+    <svg class="ptr" viewBox="0 0 22 28" aria-hidden="true"><path d="M11 27 2 6a9 9 0 1 1 18 0Z" fill="#d1352a" stroke="#1f1b16" stroke-width="2"/></svg>
+    <svg id="wheel" viewBox="-104 -104 208 208" aria-hidden="true"></svg>
+  </button>
+  <div class="bubble" id="bubble">Spin for a free website fix</div>
+</div>
+
+<div class="scrim" id="wscrim" hidden style="z-index:30"></div>
+<div class="work" id="work" role="dialog" aria-modal="true" aria-labelledby="wt" hidden>
+  <button class="x" id="wx" type="button" aria-label="Close">×</button>
+  <div id="wbody"></div>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pz" hidden>
+  <button class="x" id="x" type="button" aria-label="Close">×</button>
+  <div id="body"></div>
+</div>
+
+<script>
+{
+// ===== Settings =====
+const EMAIL="smrpl777@gmail.com";
+const NAME="Smera";
+// Form forwarding via FormSubmit (free, no account). Works once the page is live on GitHub Pages.
+// The first real submission sends you an activation email; click it once and every claim after that lands in your inbox.
+// After activating, FormSubmit emails you a random alias: paste it in place of your address below to keep your email out of the page source.
+const FORM_ENDPOINT="https://formsubmit.co/ajax/smrpl777@gmail.com";
+// ====================
+
+// w = weight. A wedge's size matches its real odds.
+const S=[
+  {t:"Mini moodboard",d:"A one-page visual direction for your next website refresh: colors, type, photo style, and a few reference sites that fit your business.",c:"#2f6fae",w:20},
+  {t:"Competitor comparison",d:"Your website side by side with two local competitors: what they do better, what you do better, and what to borrow.",c:"#f6c628",w:20},
+  {t:"Color palette refresh",d:"Three brand colors picked for your business, with simple rules for where each one goes so your site feels fresh and consistent.",c:"#2f7a33",w:16},
+  {t:"Accessibility quick scan",d:"Contrast, text size, and keyboard and screen-reader basics on your homepage, with fixes ranked by impact.",c:"#d1352a",w:16},
+  {t:"Jackpot: full site walkthrough",d:"The big one. A 20-minute recorded video walking through your whole site as a new customer, with a prioritized fix list. You can share it with whoever builds your site.",c:"#f7f2e8",w:8,jackpot:1}
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+// ===== Sites you've designed (add more here) =====
+// thumbnails are small drawings so they never break; swap for screenshots later if you like
+const TH={
+  mustard:`<svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#e3a92b"/><rect y="0" width="160" height="14" fill="#7a2e1c"/><text x="10" y="10" font-size="7" fill="#f7e7c4" font-family="Georgia,serif">MUSTARD HILL</text><path d="M62 30v8M98 30v8" stroke="#7a2e1c" stroke-width="2"/><circle cx="62" cy="42" r="5" fill="#f7e7c4" stroke="#7a2e1c" stroke-width="2"/><circle cx="98" cy="42" r="5" fill="#f7e7c4" stroke="#7a2e1c" stroke-width="2"/><path d="M50 50q12 30 24 0zM86 50q12 30 24 0z" fill="#b0352a" stroke="#7a2e1c" stroke-width="2"/><circle cx="62" cy="74" r="2.5" fill="#f7e7c4"/><circle cx="98" cy="74" r="2.5" fill="#f7e7c4"/></svg>`,
+  idrive:`<svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#eef3f9"/><rect width="160" height="14" fill="#1d3f6e"/><circle cx="10" cy="7" r="3" fill="#f6c628"/><rect x="18" y="5" width="34" height="4" rx="2" fill="#cfe0f3"/><rect x="14" y="26" width="70" height="8" rx="2" fill="#1d3f6e"/><rect x="14" y="40" width="56" height="5" rx="2" fill="#93a9c4"/><rect x="14" y="56" width="44" height="14" rx="7" fill="#2f6fae"/><rect x="94" y="26" width="54" height="36" rx="5" fill="#fff" stroke="#1d3f6e" stroke-width="1.5"/><circle cx="108" cy="42" r="7" fill="#cfe0f3"/><rect x="120" y="36" width="22" height="4" rx="2" fill="#1d3f6e"/><rect x="120" y="44" width="16" height="3" rx="1.5" fill="#93a9c4"/><rect x="14" y="80" width="134" height="8" rx="2" fill="#dbe5f0"/></svg>`,
+  salon:`<svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#fff"/><text x="8" y="34" font-size="27" fill="#0d0c0c" font-family="Didot,'Bodoni 72',Georgia,serif" letter-spacing="-1">Juniper <tspan fill="#b0122b">&amp;</tspan> Hue</text><path d="M-4 44q40-14 84 0t88 0M-4 50q40-10 84 2t88-2M-4 56q40-14 84-2t88 2M-4 62q40-8 84 0t88-4" fill="none" stroke="#0d0c0c" stroke-width=".8"/><path d="M-4 53q40-12 84 2t88-2" fill="none" stroke="#b0122b" stroke-width="1.4"/><rect x="98" y="70" width="52" height="24" fill="#fff" stroke="#0d0c0c"/><rect x="102" y="84" width="44" height="6" fill="#0d0c0c"/><rect x="10" y="74" width="62" height="5" fill="#0d0c0c" opacity=".75"/><rect x="10" y="83" width="48" height="4" fill="#0d0c0c" opacity=".35"/></svg>`
+};
+// Each work: short case study. url is optional; leave "" to hide the visit button.
+const SITES=[
+  {name:"Mustard Hill",url:"https://mustard-hill.square.site",note:"Jewelry business",th:"mustard",kick:"My own business",
+   story:"Mustard Hill is my jewelry business. There's no physical store, so the website is the shop. It has to show the pieces, tell the story, and make buying easy, all on its own."},
+  {name:"iDriveMS",url:"https://spatil-aura.github.io/iDriveMS-1/",note:"Government landing page",th:"idrive",kick:"Client work",
+   story:"A landing page I designed for a government client. The goal was simple: help people find what they need quickly, in plain language."},
+  {name:"Juniper & Hue",url:"https://claude.ai/artifact/TKinYEHahgaE74bZyVb6aH",note:"Salon landing page",th:"salon",kick:"Concept",
+   story:"A landing page concept for a hair salon: one short form instead of phone tag, with an editorial look that feels like a brand, not a template."}
+];
+$("sites").innerHTML=SITES.map(s=>`<li>${s.url?`<a class="th" href="${esc(s.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${TH[s.th]||""}</a>`:`<span class="th" aria-hidden="true">${TH[s.th]||""}</span>`}<div class="tx"><b>${esc(s.name)}</b><span class="nt">${esc(s.kick)} · ${esc(s.note)}</span><p>${esc(s.story)}</p>${s.url?`<a class="vis" href="${esc(s.url)}" target="_blank" rel="noopener">Visit ${esc(s.name)} ↗</a>`:""}</div></li>`).join("");
+const work=$("work"),wscrim=$("wscrim");let wlast=null;
+function openWork(i){const s=SITES[i];wlast=document.activeElement;
+  $("wbody").innerHTML=`<span class="th" aria-hidden="true">${TH[s.th]||""}</span><span class="kick">${esc(s.kick)}</span><h2 id="wt">${esc(s.name)}</h2><p style="font-size:17px">${esc(s.story)}</p>
+  <div class="row">${s.url?`<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Visit ${esc(s.name)} ↗</a>`:""}</div>`;
+  work.hidden=false;wscrim.hidden=false;work.scrollTop=0;$("wx").focus()}
+function closeWork(){work.hidden=true;wscrim.hidden=true;(wlast||$("toFront")).focus()}
+
+$("wx").onclick=closeWork;wscrim.onclick=closeWork;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!work.hidden)closeWork()});
+document.querySelectorAll("[data-copy]").forEach(a=>{a.addEventListener("click",async e=>{
+  const v=a.dataset.copy;e.preventDefault();
+  try{await navigator.clipboard.writeText(v)}catch{location.href=a.href;return} // if copying isn't allowed, open mail/phone instead
+  clearTimeout(a._t);a.classList.add("ok");a.textContent="Copied ✓";$("copied").textContent=v+" copied";
+  a._t=setTimeout(()=>{a.classList.remove("ok");a.textContent=v},1600);
+})});
+const card=$("card");
+function side(back,kb){card.classList.toggle("back",back);$("front").inert=back;$("front").setAttribute("aria-hidden",back);$("rear").inert=!back;$("rear").setAttribute("aria-hidden",!back);if(kb)(back?$("toFront"):$("toBack")).focus({preventScroll:true});else document.activeElement?.blur?.()}
+$("toBack").onclick=e=>side(true,e.detail===0);$("toFront").onclick=e=>side(false,e.detail===0);
+const R=96,tot=S.reduce((a,s)=>a+s.w,0);let acc=0;for(const s of S){s.a0=acc/tot*360;acc+=s.w;s.a1=acc/tot*360}
+const pt=(a,r)=>{const x=(a-90)*Math.PI/180;return[r*Math.cos(x),r*Math.sin(x)]};
+let g=`<circle r="103" fill="#1f1b16"/>`;
+S.forEach(s=>{const[x0,y0]=pt(s.a0,R),[x1,y1]=pt(s.a1,R);g+=`<path d="M0 0L${x0} ${y0}A${R} ${R} 0 0 1 ${x1} ${y1}Z" fill="${s.c}" stroke="#1f1b16" stroke-width="2"/>`;if(s.jackpot){const[sx,sy]=pt((s.a0+s.a1)/2,66);g+=`<text x="${sx}" y="${sy}" text-anchor="middle" dominant-baseline="central" font-size="18" fill="#d1352a" transform="rotate(${(s.a0+s.a1)/2} ${sx} ${sy})">★</text>`}});
+g+=`<circle r="22" fill="#f7f2e8" stroke="#1f1b16" stroke-width="2.5"/><ellipse rx="8" ry="11" transform="rotate(25)" fill="#8a6a45" stroke="#1f1b16" stroke-width="2"/><path d="M-4 -8c5 4 2 11 8 16" fill="none" stroke="#1f1b16" stroke-width="2"/>`;
+$("wheel").innerHTML=g;
+
+const wb=$("wb"),sheet=$("sheet"),scrim=$("scrim"),body=$("body");
+let rot=0,won=null,lead=null,last=null;
+function open(){last=document.activeElement;sheet.hidden=false;scrim.hidden=false;$("x").focus()}
+function close(){sheet.hidden=true;scrim.hidden=true;(last||wb).focus()}
+$("x").onclick=close;scrim.onclick=close;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sheet.hidden)close()});
+
+wb.onclick=()=>{
+  if(won){open();return}
+  wb.disabled=true;$("bubble").textContent="Spinning…";
+  let r=Math.random()*tot,pick=0;while(r>=S[pick].w){r-=S[pick].w;pick++}
+  const s=S[pick],span=s.a1-s.a0,land=s.a0+span/2+(Math.random()-.5)*span*.7;
+  rot+=360*5+(((360-land)-rot%360)+360)%360;
+  $("wheel").style.transform=`rotate(${rot}deg)`;
+  const done=()=>{won=S[pick];wb.disabled=false;$("bubble").textContent="See your prize";claim();open()};
+  matchMedia("(prefers-reduced-motion: reduce)").matches?setTimeout(done,50):$("wheel").addEventListener("transitionend",done,{once:true});
+};
+
+const tagFg=c=>["#f6c628","#7fd1ae","#f7f2e8"].includes(c)?"#1f1b16":"#fff";
+function head(label){if(won.jackpot&&label==="You won")label="★ Jackpot!";return `<span class="tag" style="background:${won.c};color:${tagFg(won.c)};${won.c==="#f7f2e8"?"border:1px solid #1f1b16":""}">${label}</span><h2 class="pz" id="pz">${esc(won.t)}</h2>`}
+
+function claim(){
+  body.innerHTML=head("You won")+`<p>${esc(won.d)}</p><p class="note">It's free. Tell me where to send it.</p>
+  <form id="f" novalidate>
+    <label for="nm">First name</label><input id="nm" autocomplete="given-name">
+    <label for="em">Email</label><input id="em" type="email" inputmode="email" autocomplete="email">
+    <label for="ws">Business website <span style="font-weight:400;color:var(--muted)">(optional)</span></label><input id="ws" type="url" inputmode="url" autocapitalize="off" autocomplete="url" placeholder="yourbusiness.com">
+    <div class="consent"><input type="checkbox" id="ok"><label for="ok">Okay to email me about this. No newsletter, no spam.</label></div>
+    <div class="err" id="er" hidden></div>
+    <div class="row"><button class="btn" type="submit">Claim it</button></div>
+  </form>`;
+  $("f").addEventListener("submit",e=>{
+    e.preventDefault();
+    const nm=$("nm").value.trim(),em=$("em").value.trim(),ws=$("ws").value.trim();
+    let m="";
+    if(!nm)m="Add your first name.";else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))m="That email doesn't look right.";else if(!$("ok").checked)m="Tick the box so I can follow up.";
+    $("er").textContent=m;$("er").hidden=!m;if(m)return;
+    lead={name:nm,email:em,site:ws};
+    if(FORM_ENDPOINT){try{fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:`New wheel claim: ${won.t}`,_template:"table",_captcha:"false",name:lead.name,email:lead.email,website:lead.site||"(not given)",prize:won.t,_replyto:lead.email})}).catch(()=>{})}catch{}}
+    done();
+  });
+}
+function done(){
+  const subject=`Claiming my free ${won.t}`;
+  const text=`Hi ${NAME},\n\nI spun the wheel on your site and won the ${won.t}!\n\nMy website: ${lead.site||"[your website]"}\n\nWhat I'd most like help with:\n[e.g. people visit but don't book]\n\nThanks,\n${lead.name}\n${lead.email}`;
+  const all=`To: ${EMAIL}\nSubject: ${subject}\n\n${text}`;
+  const mail=`mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+  body.innerHTML=head("Claimed")+`<p class="note">I'll reach out at <b>${esc(lead.email)}</b> within two business days. To jump the line, send me this email:</p>
+  <pre id="draft">${esc(all)}</pre>
+  <div class="row"><button class="btn" id="cp" type="button">Copy email</button><a class="btn alt" href="${esc(mail)}">Open in mail app</a></div>
+  <p class="note" style="margin-top:10px">Or write to ${esc(EMAIL)}</p>`;
+  $("cp").onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(all);b.textContent="Copied ✓"}catch{const r=document.createRange();r.selectNodeContents($("draft"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected, press copy"}setTimeout(()=>b.textContent="Copy email",2200)};
+}
+}
+</script>
+
+</body>
+</html>
