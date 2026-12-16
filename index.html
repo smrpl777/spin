@@ -259,15 +259,10 @@ function claim(){
   });
 }
 function done(){
-  const subject=`Claiming my free ${won.t}`;
-  const text=`Hi ${NAME},\n\nI spun the wheel on your site and won the ${won.t}!\n\nMy website: ${lead.site||"[your website]"}\n\nWhat I'd most like help with:\n[e.g. people visit but don't book]\n\nThanks,\n${lead.name}\n${lead.email}`;
-  const all=`To: ${EMAIL}\nSubject: ${subject}\n\n${text}`;
-  const mail=`mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-  body.innerHTML=head("Claimed")+`<p class="note">I'll reach out at <b>${esc(lead.email)}</b> within two business days. To jump the line, send me this email:</p>
-  <pre id="draft">${esc(all)}</pre>
-  <div class="row"><button class="btn" id="cp" type="button">Copy email</button><a class="btn alt" href="${esc(mail)}">Open in mail app</a></div>
-  <p class="note" style="margin-top:10px">Or write to ${esc(EMAIL)}</p>`;
-  $("cp").onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(all);b.textContent="Copied ✓"}catch{const r=document.createRange();r.selectNodeContents($("draft"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected, press copy"}setTimeout(()=>b.textContent="Copy email",2200)};
+  body.innerHTML=head("Claimed ✓")+`<p style="font-size:17px">You're all set. I'll email you at <b>${esc(lead.email)}</b> within two business days to get started.</p>
+  <p class="note" style="margin-top:14px">Want to speed things up? Send your website link to <a href="mailto:${EMAIL}" style="color:inherit;font-weight:700">${esc(EMAIL)}</a>.</p>
+  <div class="row"><button class="btn" id="dn" type="button">Done</button></div>`;
+  $("dn").onclick=close;
 }
 }
 </script>
