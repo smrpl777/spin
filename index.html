@@ -187,7 +187,7 @@ const SITES=[
    story:"Mustard Hill is my jewelry business. There's no physical store, so the website is the shop. It has to show the pieces, tell the story, and make buying easy, all on its own."},
   {name:"iDriveMS",url:"https://spatil-aura.github.io/iDriveMS-1/",note:"Government landing page",th:"idrive",kick:"Client work",
    story:"A landing page I designed for a government client. The goal was simple: help people find what they need quickly, in plain language."},
-  {name:"Juniper & Hue",url:"https://claude.ai/artifact/TKinYEHahgaE74bZyVb6aH",note:"Salon landing page",th:"salon",kick:"Concept",
+  {name:"Juniper & Hue",url:"salon.html",note:"Salon landing page",th:"salon",kick:"Concept",
    story:"A landing page concept for a hair salon: one short form instead of phone tag, with an editorial look that feels like a brand, not a template."}
 ];
 $("sites").innerHTML=SITES.map(s=>`<li>${s.url?`<a class="th" href="${esc(s.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${TH[s.th]||""}</a>`:`<span class="th" aria-hidden="true">${TH[s.th]||""}</span>`}<div class="tx"><b>${esc(s.name)}</b><span class="nt">${esc(s.kick)} · ${esc(s.note)}</span><p>${esc(s.story)}</p>${s.url?`<a class="vis" href="${esc(s.url)}" target="_blank" rel="noopener">Visit ${esc(s.name)} ↗</a>`:""}</div></li>`).join("");
