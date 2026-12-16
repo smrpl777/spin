@@ -260,7 +260,7 @@ function claim(){
 }
 function done(){
   body.innerHTML=head("Claimed ✓")+`<p style="font-size:17px">You're all set. I'll email you at <b>${esc(lead.email)}</b> within two business days to get started.</p>
-  <p class="note" style="margin-top:14px">Want to speed things up? Send your website link to <a href="mailto:${EMAIL}" style="color:inherit;font-weight:700">${esc(EMAIL)}</a>.</p>
+  <p class="note" style="margin-top:14px">Questions before then? Write to <a href="mailto:${EMAIL}" style="color:inherit;font-weight:700">${esc(EMAIL)}</a>.</p>
   <div class="row"><button class="btn" id="dn" type="button">Done</button></div>`;
   $("dn").onclick=close;
 }
